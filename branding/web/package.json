@@ -1,0 +1,12 @@
+{
+  "name": "@moneyfin/ux-web",
+  "description": "UX resources for the Moneyfin Web client.",
+  "version": "1.0.0",
+  "license": "CC-BY-SA-4.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moneyfin/moneyfin-ux.git",
+    "directory": "branding/web"
+  },
+  "homepage": "https://github.com/moneyfin/moneyfin-ux/tree/master/branding/web#readme"
+}
